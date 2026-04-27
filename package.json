@@ -1,0 +1,19 @@
+{
+  "name": "mon-portfolio",
+  "version": "1.0.0",
+  "description": "c'est mon portfolio",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:38893/git/franckguihikonhi-sketch/mon-portfolio"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.42.0"
+  }
+}
